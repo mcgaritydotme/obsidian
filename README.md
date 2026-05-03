@@ -3,5 +3,5 @@
 Bits and pieces related to my Obsidian setups
 
 ```
-Web Clipper Templates/  ⇽ Modified from kepano's examples
+Web Clipper Templates/  ⇽ Modified from https://github.com/kepano/clipper-templates examples
 ```
