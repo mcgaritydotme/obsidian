@@ -1,0 +1,78 @@
+{
+	"schemaVersion": "0.1.0",
+	"name": "IMDB",
+	"behavior": "create",
+	"noteContentFormat": "",
+	"properties": [
+		{
+			"name": "categories",
+			"value": "[[Mini Series]],[[Movies]],[[Specials]],[[Television Series]]",
+			"type": "multitext"
+		},
+		{
+			"name": "title",
+			"value": "{{schema:name}}",
+			"type": "text"
+		},
+		{
+			"name": "url",
+			"value": "{{url}}",
+			"type": "text"
+		},
+		{
+			"name": "description",
+			"value": "{{description}}",
+			"type": "text"
+		},
+		{
+			"name": "cover",
+			"value": "{{schema:image}}",
+			"type": "text"
+		},
+		{
+			"name": "platform",
+			"value": "",
+			"type": "multitext"
+		},
+		{
+			"name": "start",
+			"value": "",
+			"type": "date"
+		},
+		{
+			"name": "end",
+			"value": "",
+			"type": "date"
+		},
+		{
+			"name": "rating",
+			"value": "",
+			"type": "multitext"
+		},
+		{
+			"name": "created",
+			"value": "{{date}}",
+			"type": "date"
+		},
+		{
+			"name": "units_total",
+			"value": "1",
+			"type": "text"
+		},
+		{
+			"name": "units_completed",
+			"value": "",
+			"type": "text"
+		},
+		{
+			"name": "tag",
+			"value": "to-migrate",
+			"type": "text"
+		}
+	],
+	"triggers": [
+		"/^https:\\/\\/www\\.imdb\\.com\\/title\\/tt\\d+(?!\\/reference\\/)(\\/[^\\s]*)?$/"
+	],
+	"noteNameFormat": "{{schema:name}}",
+	"path": "Media Diet/Media Diet Entries"
+}
