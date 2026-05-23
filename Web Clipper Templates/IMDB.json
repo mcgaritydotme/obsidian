@@ -57,12 +57,12 @@
 		{
 			"name": "units_total",
 			"value": "1",
-			"type": "text"
+			"type": "number"
 		},
 		{
 			"name": "units_completed",
 			"value": "",
-			"type": "text"
+			"type": "number"
 		},
 		{
 			"name": "tag",
