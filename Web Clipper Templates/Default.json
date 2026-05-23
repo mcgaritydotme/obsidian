@@ -15,11 +15,6 @@
 			"type": "text"
 		},
 		{
-			"name": "description",
-			"value": "{{description}}",
-			"type": "text"
-		},
-		{
 			"name": "author",
 			"value": "{{author|split:\\\", \\\"|wikilink|join}}",
 			"type": "multitext"
@@ -35,8 +30,13 @@
 			"type": "date"
 		},
 		{
+			"name": "description",
+			"value": "{{description}}",
+			"type": "text"
+		},
+		{
 			"name": "tags",
-			"value": "clippings, to-migrate",
+			"value": "clippings",
 			"type": "multitext"
 		}
 	],
